@@ -23,11 +23,13 @@
 
     <!-- Note: This setting is deprecated, please use
     config_screenBrightnessSettingMinimumFloat instead -->
-    <integer name="config_screenBrightnessSettingMinimum">10</integer>
+    <integer name="config_screenBrightnessSettingMinimum">20</integer>
+    <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.06</item>
 
     <!-- Note: This setting is deprecated, please use
     config_screenBrightnessSettingDefaultFloat instead -->
-    <integer name="config_screenBrightnessSettingDefault">58</integer>
+    <integer name="config_screenBrightnessSettingDefault">90</integer>
+    <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.35</item>
 
     <!-- The bounding path of the cutout region of the main built-in display.
          Must either be empty if there is no cutout region, or a string that is parsable by
