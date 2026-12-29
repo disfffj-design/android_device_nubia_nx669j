@@ -78,12 +78,7 @@ PRODUCT_PACKAGES += \
     libtinycompress \
     libvolumelistener
 
-# Biometrics
-PRODUCT_COPY_FILES += \
-    frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml
-
-PRODUCT_PACKAGES += \
-    android.hardware.biometrics.fingerprint@2.3-service.nx669j
+# Biometrics disabled
 
 # Bluetooth
 PRODUCT_COPY_FILES += \
