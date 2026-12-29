@@ -3579,8 +3579,8 @@
         <ctl name="TX0 MODE" value="ADC_LP" />
         <ctl name="ADC1 ChMap" value="SWRM_TX2_CH1" />
         <ctl name="ADC1_MIXER Switch" value="1" />
-        <ctl name="ADC1 Volume" value="12" />
-        <ctl name="TX_DEC1 Volume" value="84" />
+        <ctl name="ADC1 Volume" value="15" />
+        <ctl name="TX_DEC1 Volume" value="96" />
     </path>
 
     <path name="headphones">
